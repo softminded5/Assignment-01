@@ -71,11 +71,11 @@ span {
 
 
 /* meet the speaker section */
-.meet-the-speaker-section {
+.meet-the-speaker-section, {
     max-width: 1200px;
-    margin: 0 auto;
+    margin: 0% auto;
 }
-h1 { text-align: center;
+.Meet-the-speakers { text-align: center;
     font-size: 3rem;
     margin-top: 60px;
     margin-bottom: 40px;
@@ -86,9 +86,7 @@ h1 { text-align: center;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-    
-    
+    gap: 30px;  
 }
 .d img {
     width: 100%;
@@ -97,9 +95,51 @@ h1 { text-align: center;
 .d {
     width: 100%;
     border: 1px solid #070606;
-    border-radius: 10px;
-    
+    border-radius: 10px;   
 }
 .p-blue, h3, .p-ash {
     margin-left: 25px;
+} 
+
+/* Secure Your Spot start */
+.secure-spot { text-align: center;
+    font-size: 3rem;
+    margin-top: 60px;
+    margin-bottom: 4px;}
+.spot-container {
+    max-width: 1000px;
+    margin: 0% auto;
+    margin-top: 150px;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0px;
+    
+}
+
+.card-box {
+    width: 30%;
+    text-align: left;
+   padding: 15px 30px;
+   border: 1px solid rgb(212, 210, 210);
+   border-radius: 10px;
+   align-items: center;
+}
+.card-box2 {
+    width: 30%;
+    text-align: left;
+   padding: 15px 30px;
+   border: 1px solid rgb(179, 177, 177);
+   border-radius: 10px;
+   background-color: #0D1B2A;
+   color: white;
+}
+
+.p2-price {
+    padding-bottom: 20px;
+    color: #9c9c9c;
 }
