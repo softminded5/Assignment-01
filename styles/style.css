@@ -1,6 +1,6 @@
 * {
     margin: 0;
-    padding: 0;
+    padding: 0 ;
     box-sizing: border-box;
     max-width: 1200px;
 }
@@ -55,4 +55,30 @@ span {font-style: italic;}
 .dibba h1 { font-size: 4rem;
     margin-top: 100px;
     
+}
+
+
+/* meet the speaker section */
+
+h1 { text-align: center;
+    font-size: 3rem;
+    margin-top: 60px;
+    margin-bottom: 40px;
+
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+
+    margin: 0 auto
+    
+}
+.d {
+    border: 1px solid #110000;
+    border-radius: 10px;
+    text-align: left;
+}
+.p-blue, h3, .p-ash {
+    margin-left: 25px;
 }
