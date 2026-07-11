@@ -97,6 +97,10 @@ span {
     border: 1px solid #070606;
     border-radius: 10px;   
 }
+.p-blue{
+    color: #1c1fe6;
+    font-size: 14px;
+}
 .p-blue, h3, .p-ash {
     margin-left: 25px;
 } 
@@ -148,3 +152,31 @@ span {
     justify-content: center;
 }
 /* end */
+
+
+/* mising content */
+
+
+
+
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0% auto;
+    background-color: #5b738b;
+}
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+
+}
+.footer-bottom{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.end {
+    color: aliceblue;
+}
