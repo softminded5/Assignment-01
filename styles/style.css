@@ -71,7 +71,7 @@ span {
 
 
 /* meet the speaker section */
-.meet-the-speaker-section, {
+.meet-the-speaker-section {
     max-width: 1200px;
     margin: 0% auto;
 }
@@ -142,5 +142,9 @@ span {
 .p2-price {
     padding-bottom: 20px;
     color: #9c9c9c;
+}
+.btn-div {
+    display: flex;
+    justify-content: center;
 }
 /* end */
