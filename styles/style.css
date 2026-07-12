@@ -9,13 +9,14 @@
 .menu-container a:hover { background-color: aqua;}
 .btn:hover { background-color: aqua;}
 
-.btn {background-color: #2345df;
+.btn, .btn1 {background-color: #2345df;
     padding: 10px 20px;
     border-radius: 5px;
     font-weight: bold;
-   color: white;
-   border: none;
+    color: white;
+    border: none;
 }
+
 
 /* nav start */
 .nav-container-width {
@@ -42,30 +43,37 @@ padding: 10px 80px;
 }
 
 /* hero section start */
-.hero-container-width{
+.hero-section{
     max-width: 1200px;
     margin: 0 auto;
-     background-image: 
+    background-image: 
     linear-gradient(to right, rgba(0, 0, 0, 3.6), rgba(22, 2, 16, 0.5)),
     url("../image/banner.jpg");
-    width: 100%; height: 30vmax;
+    width: 100%; height: 50%;
     background-size: cover;
     background-position: center;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    align-items: center;
+}
+.hero-container{
     align-items: center;
     text-align: center;
     color: white;
 }
-.bp {margin-bottom: 50px;}
+.banner-btn-div{
+    align-content: center;
+}
+.bp {margin-bottom: 60px;}
+.btn1 {margin-bottom: 40px;}
 
 span {
     font-style: italic;
 }
 
-.hero-container-width h1 { font-size: 4rem;
-    margin-top: 100px;
+.hero-container h1 { font-size: 3rem;
+    margin-top: 40px;
+    
     
 }
 
@@ -156,7 +164,34 @@ span {
 
 /* mising content */
 
-
+.miss-section{
+    max-width: 1200px;
+    margin: 0% auto;
+}
+.Technologies-Tools-container {
+    text-align: center;
+}
+.title-box{
+margin-bottom: 40px;
+}
+.technology-grid {
+    margin: 30px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+.Technologies-box {
+    padding: 10px;
+    background: rgb(247, 248, 248);
+    border-radius: 16px;
+    box-shadow: 0 10px 15px rgba(19, 127, 250, 0.562);
+    align-content: center;
+}
+.Technologies-box img {
+    width: 100%;
+    display: block;
+    padding: 25px 0px;
+}
 
 
 
