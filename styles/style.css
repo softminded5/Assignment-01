@@ -9,6 +9,11 @@
 .menu-container a:hover { background-color: aqua;}
 .btn:hover { background-color: aqua;}
 
+.nav-container-width, .hero-section, .meet-the-speaker-section, .speaker-container, .spot-container, .miss-section, .footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
 .btn, .btn1 {background-color: #2345df;
     padding: 10px 20px;
     border-radius: 5px;
@@ -19,10 +24,7 @@
 
 
 /* nav start */
-.nav-container-width {
-    max-width: 1200px;
-    margin: 0 auto;
-}
+
 nav {
 display: flex;
 justify-content: space-between;
@@ -43,9 +45,7 @@ padding: 10px 80px;
 }
 
 /* hero section start */
-.hero-section{
-    max-width: 1200px;
-    margin: 0 auto;
+.hero-section {
     background-image: 
     linear-gradient(to right, rgba(0, 0, 0, 3.6), rgba(22, 2, 16, 0.5)),
     url("../image/banner.jpg");
@@ -66,23 +66,16 @@ padding: 10px 80px;
 }
 .bp {margin-bottom: 60px;}
 .btn1 {margin-bottom: 40px;}
-
 span {
     font-style: italic;
 }
-
 .hero-container h1 { font-size: 3rem;
-    margin-top: 40px;
-    
-    
+    margin-top: 40px; 
 }
 
 
 /* meet the speaker section */
-.meet-the-speaker-section {
-    max-width: 1200px;
-    margin: 0% auto;
-}
+
 .Meet-the-speakers { text-align: center;
     font-size: 3rem;
     margin-top: 60px;
@@ -90,8 +83,6 @@ span {
 
 }
 .speaker-container {
-    max-width: 1200px;
-    margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;  
@@ -119,8 +110,6 @@ span {
     margin-top: 60px;
     margin-bottom: 4px;}
 .spot-container {
-    max-width: 1000px;
-    margin: 0% auto;
     margin-top: 150px;
     text-align: center;
 }
@@ -166,17 +155,13 @@ span {
 
 /* mising content */
 
-.miss-section{
-    max-width: 1200px;
-    margin: 0% auto;
-}
 .Technologies-Tools-container {
     text-align: center;
 }
 .title-box{
 margin-bottom: 40px;
 }
-.technology-grid {
+ {
     margin: 50px 0;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -189,28 +174,25 @@ margin-bottom: 40px;
     box-shadow: 0 10px 15px rgba(19, 127, 250, 0.562);
     align-content: center;
     margin: 10px 0;
+    text-align: left;
 }
 .Technologies-box img, .toolbox img {
     width: 100%;
     display: block;
+    margin-bottom: 30px;
 }
 .hr1 {border: 1px solid rgb(190, 190, 189);
 margin: 1% 15%;
 }
-.tools-grid {
+.technology-grid, .tools-grid {
     display: grid;
     grid-template-columns: repeat(8, 1fr);
     gap: 40px;
     margin-bottom: 50px;
 }
- 
 
-
-
-
+   /* Footer section */
 .footer-container {
-    max-width: 1200px;
-    margin: 0% auto;
     background-color: #5b738b;
 }
 .footer-top {
@@ -225,6 +207,6 @@ margin: 1% 15%;
     justify-content: center;
     padding: 10px;
 }
-.end {
+.p-end {
     color: aliceblue;
 }
