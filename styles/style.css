@@ -124,7 +124,9 @@ span {
     margin-top: 150px;
     text-align: center;
 }
-
+.ul-div ul{
+    margin-left: 20px;
+}
 .card-container {
     display: flex;
     align-items: center;
@@ -175,23 +177,34 @@ span {
 margin-bottom: 40px;
 }
 .technology-grid {
-    margin: 30px;
+    margin: 50px 0;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 40px;
 }
-.Technologies-box {
+.Technologies-box, .toolbox {
     padding: 10px;
     background: rgb(247, 248, 248);
     border-radius: 16px;
     box-shadow: 0 10px 15px rgba(19, 127, 250, 0.562);
     align-content: center;
+    margin: 10px 0;
 }
-.Technologies-box img {
+.Technologies-box img, .toolbox img {
     width: 100%;
     display: block;
-    padding: 25px 0px;
 }
+.hr1 {border: 1px solid rgb(190, 190, 189);
+margin: 1% 15%;
+}
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 40px;
+    margin-bottom: 50px;
+}
+ 
+
 
 
 
