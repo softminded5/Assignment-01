@@ -161,12 +161,7 @@ span {
 .title-box{
 margin-bottom: 40px;
 }
- {
-    margin: 50px 0;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 40px;
-}
+
 .Technologies-box, .toolbox {
     padding: 10px;
     background: rgb(247, 248, 248);
